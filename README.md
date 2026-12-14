@@ -1,6 +1,6 @@
 # standalone-emu
 
-Run an Android emulator on an Apple Silicon Mac **without Android Studio and without Java**.
+Run an Android emulator on an Apple Silicon Mac without Android Studio and without Java.
 
 It downloads only the pieces you need (adb, the emulator and one system image straight from Google), writes the virtual device config by hand, and gives you a small `standalone-emu` command. Handy when disk space is tight, or when the JVM-based `sdkmanager` / `avdmanager` tools crash on your machine (e.g. macOS betas).
 
